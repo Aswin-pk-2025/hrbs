@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compliance & Risk Management - HR B School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .service-page {
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+        
+        .service-hero {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-green));
+            color: var(--white);
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .service-hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .service-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .service-content {
+            padding: 4rem 0;
+        }
+        
+        .content-wrapper {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+        
+        .service-details h2 {
+            color: var(--text-dark);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .service-details h3 {
+            color: var(--primary-blue);
+            font-size: 1.3rem;
+            margin: 2rem 0 1rem 0;
+            font-weight: 600;
+        }
+        
+        .service-details p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .service-details ul {
+            margin: 1.5rem 0;
+            padding-left: 1.5rem;
+        }
+        
+        .service-details li {
+            color: var(--text-light);
+            margin-bottom: 0.8rem;
+            line-height: 1.6;
+        }
+        
+        .quote-form {
+            background: #f8f9fa;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 120px;
+        }
+        
+        .quote-form h3 {
+            color: var(--text-dark);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            color: var(--text-dark);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e1e5e9;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            height: 120px;
+        }
+        
+        .form-submit {
+            width: 100%;
+            background: var(--primary-blue);
+            color: var(--white);
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .form-submit:hover {
+            background: #2968d8;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(67, 133, 245, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .service-hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .content-wrapper {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .quote-form {
+                position: static;
+                margin-top: 2rem;
+            }
+            
+            .service-content {
+                padding: 2rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="../index.html">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTAwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSIwIiB5PSIzMCIgZm9udC1mYW1pbHk9IlBvcHBpbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiPgo8dHNwYW4gZmlsbD0iIzE4YTE2ZSI+aHI8L3RzcGFuPgo8dHNwYW4gZmlsbD0iIzQzODVmNSI+YjwvdHNwYW4+Cjx0c3BhbiBmaWxsPSIjMTA3MDRlIj5zPC90c3Bhbj4KPC90ZXh0Pgo8L3N2Zz4=" alt="HR B School">
+                    </a>
+                </div>
+                
+                <!-- Navigation -->
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                        <li><a href="../index.html#courses" class="nav-link">Courses</a></li>
+                        <li><a href="../index.html#consultancy" class="nav-link active">Consultancy</a></li>
+                        <li><a href="../index.html#about" class="nav-link">About Us</a></li>
+                        <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- CTA Button -->
+                <a href="#quote" class="btn btn-primary header-cta">Get a Quote</a>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="service-page">
+        <!-- Service Hero Section -->
+        <section class="service-hero">
+            <div class="container">
+                <h1>Compliance & Risk Management</h1>
+                <p>Ensure full compliance with employment laws and regulations while minimizing risks and protecting your organization.</p>
+            </div>
+        </section>
+
+        <!-- Service Content -->
+        <section class="service-content">
+            <div class="container">
+                <div class="content-wrapper">
+                    <!-- Service Details (70% width) -->
+                    <div class="service-details">
+                        <h2>Comprehensive HR Compliance & Risk Protection</h2>
+                        
+                        <p>In today's complex regulatory environment, HR compliance is not just about following rules—it's about protecting your organization from significant legal, financial, and reputational risks. Employment laws continue to evolve rapidly, with new regulations emerging at federal, state, and local levels that can dramatically impact how you manage your workforce.</p>
+                        
+                        <p>Our Compliance & Risk Management consultancy provides comprehensive protection by helping organizations understand, implement, and maintain compliance with all applicable employment laws and regulations while building robust risk management frameworks that protect against potential liabilities.</p>
+                        
+                        <h3>Comprehensive Compliance Assessment & Audit</h3>
+                        
+                        <p>Understanding your current compliance status is the foundation of effective risk management. We conduct thorough compliance audits that examine all aspects of your HR practices against current legal requirements and industry best practices.</p>
+                        
+                        <ul>
+                            <li><strong>Multi-Jurisdictional Compliance Review:</strong> Assess compliance across all applicable federal, state, and local employment laws and regulations.</li>
+                            <li><strong>Policy & Procedure Analysis:</strong> Comprehensive review of all HR policies, procedures, and practices for legal compliance.</li>
+                            <li><strong>Documentation & Record-Keeping Audit:</strong> Evaluate documentation practices to ensure proper record-keeping and legal protection.</li>
+                            <li><strong>Training & Communication Assessment:</strong> Review current compliance training programs and communication strategies.</li>
+                            <li><strong>Risk Prioritization & Remediation Planning:</strong> Identify high-risk areas and develop prioritized action plans for addressing compliance gaps.</li>
+                            <li><strong>Ongoing Monitoring & Updates:</strong> Establish systems for staying current with changing laws and regulations.</li>
+                        </ul>
+                        
+                        <h3>Key Compliance Areas We Address</h3>
+                        
+                        <p>Our expertise spans the full spectrum of employment law compliance requirements that impact modern organizations:</p>
+                        
+                        <h3>Equal Employment Opportunity & Anti-Discrimination</h3>
+                        
+                        <p>Ensure full compliance with EEOC regulations, ADA requirements, and all federal, state, and local anti-discrimination laws. We help organizations create inclusive environments while maintaining legal protection through proper policies, training, and incident response procedures.</p>
+                        
+                        <h3>Wage & Hour Compliance</h3>
+                        
+                        <p>Navigate complex Fair Labor Standards Act (FLSA) requirements, state wage laws, and local ordinances. Our expertise includes exempt/non-exempt classifications, overtime calculations, meal and break requirements, and recordkeeping obligations.</p>
+                        
+                        <h3>Leave Management & Benefits Compliance</h3>
+                        
+                        <p>Manage compliance with FMLA, ADA accommodation requirements, state leave laws, and benefits regulations. We help organizations balance employee needs with business requirements while maintaining full legal compliance.</p>
+                        
+                        <h3>Workplace Safety & Health Compliance</h3>
+                        
+                        <p>Ensure compliance with OSHA requirements and state safety regulations. We help organizations create safe working environments while maintaining proper documentation and reporting procedures.</p>
+                        
+                        <h3>Data Privacy & Security Compliance</h3>
+                        
+                        <p>With increasing focus on employee data protection, we help organizations comply with privacy laws, implement proper data handling procedures, and protect sensitive employee information.</p>
+                        
+                        <h3>Risk Management Framework Development</h3>
+                        
+                        <p>Beyond compliance, we help organizations build comprehensive risk management frameworks that proactively identify, assess, and mitigate HR-related risks before they become significant problems.</p>
+                        
+                        <h3>Policy Development & Implementation</h3>
+                        
+                        <p>Well-crafted policies are your first line of defense against compliance violations and legal challenges. We develop comprehensive policy frameworks that provide clear guidance while maintaining legal protection.</p>
+                        
+                        <h3>Training & Education Programs</h3>
+                        
+                        <p>Compliance training is essential for creating awareness and preventing violations. We design and implement training programs that engage employees while providing practical guidance on compliance requirements.</p>
+                        
+                        <h3>Incident Response & Investigation Procedures</h3>
+                        
+                        <p>When compliance issues arise, proper response is critical. We help organizations develop effective incident response procedures that protect employees while minimizing legal exposure.</p>
+                        
+                        <h3>Ongoing Monitoring & Updates</h3>
+                        
+                        <p>Employment laws change frequently, requiring ongoing attention to maintain compliance. We provide monitoring services that keep organizations informed of relevant legal changes and their implications.</p>
+                        
+                        <h3>Legal Technology Integration</h3>
+                        
+                        <p>Modern compliance management requires technology solutions that automate tracking, reporting, and documentation. We help organizations select and implement compliance management systems that reduce administrative burden while improving protection.</p>
+                        
+                        <h3>Expected Outcomes & Risk Reduction</h3>
+                        
+                        <p>Organizations that implement our compliance and risk management services typically achieve significant improvements in legal protection:</p>
+                        
+                        <ul>
+                            <li>80-95% reduction in compliance violations and regulatory issues</li>
+                            <li>60-80% improvement in audit readiness and documentation quality</li>
+                            <li>40-60% reduction in employment-related legal claims and disputes</li>
+                            <li>50-70% improvement in manager confidence in handling HR issues</li>
+                            <li>Significant cost savings through proactive risk prevention</li>
+                            <li>Enhanced organizational reputation and employer brand protection</li>
+                        </ul>
+                        
+                        <p>Ready to protect your organization with comprehensive compliance and risk management? Our team of employment law experts is here to help you build robust protection against legal and regulatory risks. Let's discuss how we can help you create a compliance framework that provides peace of mind while supporting business success.</p>
+                    </div>
+                    
+                    <!-- Quote Form (30% width) -->
+                    <div class="quote-form" id="quote">
+                        <h3>Get a Quote</h3>
+                        <form id="quoteForm">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="companyName">Company Name *</label>
+                                <input type="text" id="companyName" name="companyName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="workEmail">Work Email *</label>
+                                <input type="email" id="workEmail" name="workEmail" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phoneNumber">Phone Number</label>
+                                <input type="tel" id="phoneNumber" name="phoneNumber">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Tell us about your compliance and risk management needs</label>
+                                <textarea id="message" name="message" placeholder="Please describe your current compliance challenges and risk management objectives..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="form-submit">Submit Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTAwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSIwIiB5PSIzMCIgZm9udC1mYW1pbHk9IlBvcHBpbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiPgo8dHNwYW4gZmlsbD0iI2ZmZmZmZiI+aHI8L3RzcGFuPgo8dHNwYW4gZmlsbD0iIzQzODVmNSI+YjwvdHNwYW4+Cjx0c3BhbiBmaWxsPSIjZmZmZmZmIj5zPC90c3Bhbj4KPC90ZXh0Pgo8L3N2Zz4=" alt="HR B School">
+                    </div>
+                    <p class="footer-mission">Empowering HR professionals with world-class education and consultancy services to drive organizational excellence.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#home">Home</a></li>
+                        <li><a href="../index.html#courses">Courses</a></li>
+                        <li><a href="../index.html#consultancy">Consultancy</a></li>
+                        <li><a href="../index.html#about">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Contact Information</h4>
+                    <div class="contact-info">
+                        <p>📍 123 Business District, Professional Plaza, Suite 456</p>
+                        <p>📧 info@hrbschool.com</p>
+                        <p>📞 +1 (555) 123-4567</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">🔗</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">📺</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 HR B School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script>
+        // Form handling for the quote form
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Basic form validation
+            if (!data.fullName || !data.companyName || !data.workEmail) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(data.workEmail)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+            
+            // Show success message (in a real implementation, this would submit to a server)
+            alert('Thank you for your inquiry! We will contact you within 24 hours to discuss your compliance and risk management needs.');
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>

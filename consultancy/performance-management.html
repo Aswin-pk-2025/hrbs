@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Management Systems - HR B School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .service-page {
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+        
+        .service-hero {
+            background: linear-gradient(135deg, var(--secondary-green), var(--primary-blue));
+            color: var(--white);
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .service-hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .service-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .service-content {
+            padding: 4rem 0;
+        }
+        
+        .content-wrapper {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+        
+        .service-details h2 {
+            color: var(--text-dark);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .service-details h3 {
+            color: var(--secondary-green);
+            font-size: 1.3rem;
+            margin: 2rem 0 1rem 0;
+            font-weight: 600;
+        }
+        
+        .service-details p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .service-details ul {
+            margin: 1.5rem 0;
+            padding-left: 1.5rem;
+        }
+        
+        .service-details li {
+            color: var(--text-light);
+            margin-bottom: 0.8rem;
+            line-height: 1.6;
+        }
+        
+        .quote-form {
+            background: #f8f9fa;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 120px;
+        }
+        
+        .quote-form h3 {
+            color: var(--text-dark);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            color: var(--text-dark);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e1e5e9;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-green);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            height: 120px;
+        }
+        
+        .form-submit {
+            width: 100%;
+            background: var(--secondary-green);
+            color: var(--white);
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .form-submit:hover {
+            background: #138f5e;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(24, 161, 110, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .service-hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .content-wrapper {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .quote-form {
+                position: static;
+                margin-top: 2rem;
+            }
+            
+            .service-content {
+                padding: 2rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="../index.html">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTAwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSIwIiB5PSIzMCIgZm9udC1mYW1pbHk9IlBvcHBpbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiPgo8dHNwYW4gZmlsbD0iIzE4YTE2ZSI+aHI8L3RzcGFuPgo8dHNwYW4gZmlsbD0iIzQzODVmNSI+YjwvdHNwYW4+Cjx0c3BhbiBmaWxsPSIjMTA3MDRlIj5zPC90c3Bhbj4KPC90ZXh0Pgo8L3N2Zz4=" alt="HR B School">
+                    </a>
+                </div>
+                
+                <!-- Navigation -->
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                        <li><a href="../index.html#courses" class="nav-link">Courses</a></li>
+                        <li><a href="../index.html#consultancy" class="nav-link active">Consultancy</a></li>
+                        <li><a href="../index.html#about" class="nav-link">About Us</a></li>
+                        <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- CTA Button -->
+                <a href="#quote" class="btn btn-primary header-cta">Get a Quote</a>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="service-page">
+        <!-- Service Hero Section -->
+        <section class="service-hero">
+            <div class="container">
+                <h1>Performance Management Systems</h1>
+                <p>Design and implement effective performance evaluation frameworks that drive employee engagement and organizational success.</p>
+            </div>
+        </section>
+
+        <!-- Service Content -->
+        <section class="service-content">
+            <div class="container">
+                <div class="content-wrapper">
+                    <!-- Service Details (70% width) -->
+                    <div class="service-details">
+                        <h2>Transform Performance Management for Maximum Impact</h2>
+                        
+                        <p>Traditional performance management approaches are failing organizations and employees alike. Annual reviews, outdated rating systems, and bureaucratic processes are giving way to dynamic, continuous performance management systems that truly drive individual and organizational success.</p>
+                        
+                        <p>Our Performance Management Systems consultancy helps organizations design and implement modern, evidence-based performance management frameworks that align individual performance with business objectives, enhance employee engagement, and create a culture of continuous improvement and growth.</p>
+                        
+                        <h3>Modern Performance Management Philosophy</h3>
+                        
+                        <p>Effective performance management is about much more than measuring what happened—it's about creating the conditions for peak performance to occur consistently. Our approach focuses on forward-looking, development-oriented systems that emphasize coaching, goal alignment, and continuous feedback.</p>
+                        
+                        <ul>
+                            <li><strong>Continuous Performance Conversations:</strong> Replace annual reviews with ongoing coaching discussions and regular check-ins.</li>
+                            <li><strong>Goal Setting & Alignment:</strong> Connect individual goals directly to team and organizational objectives using frameworks like OKRs.</li>
+                            <li><strong>Real-Time Feedback Systems:</strong> Enable immediate, actionable feedback that drives performance improvement.</li>
+                            <li><strong>Development-Focused Reviews:</strong> Shift from evaluation-focused to development-focused performance discussions.</li>
+                            <li><strong>Recognition & Rewards Integration:</strong> Align recognition programs with performance outcomes and organizational values.</li>
+                            <li><strong>Data-Driven Performance Insights:</strong> Leverage analytics to identify performance trends and improvement opportunities.</li>
+                        </ul>
+                        
+                        <h3>Comprehensive System Design & Implementation</h3>
+                        
+                        <p>We work closely with your leadership team and HR function to design performance management systems that fit your organizational culture, business model, and strategic objectives. Our systematic approach ensures successful implementation and sustainable adoption.</p>
+                        
+                        <h3>Goal Setting & Cascading Framework</h3>
+                        
+                        <p>Effective performance management starts with clear, aligned goals. We help organizations implement robust goal-setting methodologies that ensure individual performance directly contributes to business success. Whether using OKRs, SMART goals, or other frameworks, we ensure goal alignment from the C-suite to front-line employees.</p>
+                        
+                        <h3>Performance Evaluation & Rating Systems</h3>
+                        
+                        <p>When performance ratings are necessary, we design systems that are fair, accurate, and meaningful. This includes calibration processes, multi-source feedback mechanisms, and evaluation criteria that truly reflect job performance and organizational contribution.</p>
+                        
+                        <h3>Manager Training & Capability Building</h3>
+                        
+                        <p>Managers are the linchpin of effective performance management. We provide comprehensive training programs that develop managers' capabilities in coaching, feedback delivery, performance discussions, and development planning. Our training combines theoretical knowledge with practical skills practice.</p>
+                        
+                        <h3>Technology Integration & Automation</h3>
+                        
+                        <p>Modern performance management requires technology that makes processes seamless and engaging. We help organizations select and implement performance management platforms that automate administrative tasks while enhancing the user experience for both managers and employees.</p>
+                        
+                        <h3>Performance Analytics & Insights</h3>
+                        
+                        <p>Data-driven performance management provides valuable insights into individual, team, and organizational performance patterns. We implement analytics capabilities that identify high performers, performance gaps, and improvement opportunities while respecting employee privacy and promoting fairness.</p>
+                        
+                        <h3>Culture Integration & Change Management</h3>
+                        
+                        <p>Performance management system success depends heavily on cultural alignment and change management. We work with organizations to ensure performance management practices reinforce desired cultural behaviors and values while managing the transition from legacy approaches.</p>
+                        
+                        <h3>Diversity, Equity & Inclusion Considerations</h3>
+                        
+                        <p>Performance management systems must promote fairness and equity across all employee populations. We build DEI principles into every aspect of performance management design, from goal setting to evaluation criteria to development planning, ensuring equitable treatment and opportunities for all employees.</p>
+                        
+                        <h3>Expected Outcomes & Business Impact</h3>
+                        
+                        <p>Organizations that implement our performance management systems typically see significant improvements across key performance indicators:</p>
+                        
+                        <ul>
+                            <li>25-40% improvement in employee engagement scores</li>
+                            <li>30-50% increase in goal achievement rates</li>
+                            <li>20-35% improvement in manager effectiveness ratings</li>
+                            <li>40-60% reduction in performance management administrative burden</li>
+                            <li>15-25% improvement in retention rates for high performers</li>
+                            <li>Significant improvement in performance conversation quality and frequency</li>
+                        </ul>
+                        
+                        <p>Ready to transform your performance management approach and unlock your organization's full potential? Our team of performance management experts is here to help you design and implement systems that drive exceptional results. Let's discuss how we can help you create a performance management culture that energizes your workforce and accelerates business success.</p>
+                    </div>
+                    
+                    <!-- Quote Form (30% width) -->
+                    <div class="quote-form" id="quote">
+                        <h3>Get a Quote</h3>
+                        <form id="quoteForm">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="companyName">Company Name *</label>
+                                <input type="text" id="companyName" name="companyName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="workEmail">Work Email *</label>
+                                <input type="email" id="workEmail" name="workEmail" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phoneNumber">Phone Number</label>
+                                <input type="tel" id="phoneNumber" name="phoneNumber">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Tell us about your performance management needs</label>
+                                <textarea id="message" name="message" placeholder="Please describe your current performance management challenges and objectives..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="form-submit">Submit Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTAwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSIwIiB5PSIzMCIgZm9udC1mYW1pbHk9IlBvcHBpbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiPgo8dHNwYW4gZmlsbD0iI2ZmZmZmZiI+aHI8L3RzcGFuPgo8dHNwYW4gZmlsbD0iIzQzODVmNSI+YjwvdHNwYW4+Cjx0c3BhbiBmaWxsPSIjZmZmZmZmIj5zPC90c3Bhbj4KPC90ZXh0Pgo8L3N2Zz4=" alt="HR B School">
+                    </div>
+                    <p class="footer-mission">Empowering HR professionals with world-class education and consultancy services to drive organizational excellence.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#home">Home</a></li>
+                        <li><a href="../index.html#courses">Courses</a></li>
+                        <li><a href="../index.html#consultancy">Consultancy</a></li>
+                        <li><a href="../index.html#about">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Contact Information</h4>
+                    <div class="contact-info">
+                        <p>📍 123 Business District, Professional Plaza, Suite 456</p>
+                        <p>📧 info@hrbschool.com</p>
+                        <p>📞 +1 (555) 123-4567</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">🔗</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">📺</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 HR B School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script>
+        // Form handling for the quote form
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Basic form validation
+            if (!data.fullName || !data.companyName || !data.workEmail) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(data.workEmail)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+            
+            // Show success message (in a real implementation, this would submit to a server)
+            alert('Thank you for your inquiry! We will contact you within 24 hours to discuss your performance management system needs.');
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>

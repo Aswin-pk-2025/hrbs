@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culture Development & Change - HR B School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .service-page {
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+        
+        .service-hero {
+            background: linear-gradient(135deg, var(--dark-green), var(--secondary-green));
+            color: var(--white);
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .service-hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .service-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .service-content {
+            padding: 4rem 0;
+        }
+        
+        .content-wrapper {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+        
+        .service-details h2 {
+            color: var(--text-dark);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .service-details h3 {
+            color: var(--dark-green);
+            font-size: 1.3rem;
+            margin: 2rem 0 1rem 0;
+            font-weight: 600;
+        }
+        
+        .service-details p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .service-details ul {
+            margin: 1.5rem 0;
+            padding-left: 1.5rem;
+        }
+        
+        .service-details li {
+            color: var(--text-light);
+            margin-bottom: 0.8rem;
+            line-height: 1.6;
+        }
+        
+        .quote-form {
+            background: #f8f9fa;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 120px;
+        }
+        
+        .quote-form h3 {
+            color: var(--text-dark);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            color: var(--text-dark);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e1e5e9;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--dark-green);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            height: 120px;
+        }
+        
+        .form-submit {
+            width: 100%;
+            background: var(--dark-green);
+            color: var(--white);
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .form-submit:hover {
+            background: #0a5438;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(16, 112, 78, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .service-hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .content-wrapper {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .quote-form {
+                position: static;
+                margin-top: 2rem;
+            }
+            
+            .service-content {
+                padding: 2rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="../index.html">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTAwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSIwIiB5PSIzMCIgZm9udC1mYW1pbHk9IlBvcHBpbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiPgo8dHNwYW4gZmlsbD0iIzE4YTE2ZSI+aHI8L3RzcGFuPgo8dHNwYW4gZmlsbD0iIzQzODVmNSI+YjwvdHNwYW4+Cjx0c3BhbiBmaWxsPSIjMTA3MDRlIj5zPC90c3Bhbj4KPC90ZXh0Pgo8L3N2Zz4=" alt="HR B School">
+                    </a>
+                </div>
+                
+                <!-- Navigation -->
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                        <li><a href="../index.html#courses" class="nav-link">Courses</a></li>
+                        <li><a href="../index.html#consultancy" class="nav-link active">Consultancy</a></li>
+                        <li><a href="../index.html#about" class="nav-link">About Us</a></li>
+                        <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- CTA Button -->
+                <a href="#quote" class="btn btn-primary header-cta">Get a Quote</a>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="service-page">
+        <!-- Service Hero Section -->
+        <section class="service-hero">
+            <div class="container">
+                <h1>Culture Development & Change</h1>
+                <p>Build a thriving workplace culture that drives results through expert guidance and organizational transformation.</p>
+            </div>
+        </section>
+
+        <!-- Service Content -->
+        <section class="service-content">
+            <div class="container">
+                <div class="content-wrapper">
+                    <!-- Service Details (70% width) -->
+                    <div class="service-details">
+                        <h2>Transform Your Organizational Culture</h2>
+                        
+                        <p>Organizational culture is the invisible force that shapes every aspect of your business—from employee engagement and retention to innovation and financial performance. In today's competitive business environment, having a strong, aligned culture isn't just nice to have—it's a strategic imperative for sustainable success.</p>
+                        
+                        <p>Our Culture Development & Change consultancy helps organizations assess, design, and implement culture transformation initiatives that align with business strategy, engage employees, and drive measurable business results. We understand that culture change is complex, long-term work that requires expert guidance, systematic approaches, and sustained commitment.</p>
+                        
+                        <h3>Comprehensive Culture Assessment & Strategy</h3>
+                        
+                        <p>Every successful culture transformation begins with deep understanding of your current cultural reality. We conduct comprehensive culture assessments that go beyond surface-level surveys to uncover the real beliefs, behaviors, and systems that drive your organization.</p>
+                        
+                        <ul>
+                            <li><strong>Culture Diagnostic & Assessment:</strong> Multi-dimensional analysis of current culture including values, behaviors, systems, and leadership practices.</li>
+                            <li><strong>Cultural Gap Analysis:</strong> Identify differences between current culture and desired future state aligned with business strategy.</li>
+                            <li><strong>Stakeholder Engagement & Input:</strong> Gather insights from employees at all levels to understand cultural perceptions and experiences.</li>
+                            <li><strong>Culture Vision & Strategy Development:</strong> Define target culture that supports business objectives and resonates with employees.</li>
+                            <li><strong>Change Roadmap & Implementation Planning:</strong> Create detailed plans for cultural transformation with clear milestones and success metrics.</li>
+                            <li><strong>Leadership Alignment & Commitment:</strong> Ensure leadership team understanding, buy-in, and active sponsorship of culture change.</li>
+                        </ul>
+                        
+                        <h3>Cultural Foundation Building</h3>
+                        
+                        <p>Strong organizational cultures are built on solid foundations of clear values, defined behaviors, and aligned systems. We help organizations establish these foundational elements and embed them throughout the organization.</p>
+                        
+                        <h3>Values Definition & Integration</h3>
+                        
+                        <p>Organizational values should be more than words on the wall—they should be lived principles that guide decision-making and behavior at every level. We facilitate collaborative processes to define authentic values that reflect your organization's identity and aspirations, then help integrate these values into all aspects of organizational life.</p>
+                        
+                        <h3>Behavioral Standards & Expectations</h3>
+                        
+                        <p>Values come to life through behaviors. We help organizations define specific, observable behaviors that demonstrate their values in action, creating clear expectations for how employees should interact, collaborate, and perform their work.</p>
+                        
+                        <h3>Systems & Process Alignment</h3>
+                        
+                        <p>Culture is reinforced through organizational systems and processes. We review and redesign key HR systems—including hiring, performance management, recognition, and development—to ensure they support and reinforce the desired culture.</p>
+                        
+                        <h3>Leadership Development & Modeling</h3>
+                        
+                        <p>Leaders at every level play a critical role in shaping and sustaining organizational culture. We provide targeted leadership development that builds capabilities in culture modeling, communication, and change leadership.</p>
+                        
+                        <h3>Communication & Engagement Strategy</h3>
+                        
+                        <p>Effective culture change requires ongoing communication that keeps employees informed, engaged, and motivated throughout the transformation journey. We develop comprehensive communication strategies that use multiple channels and methods to reach all employees effectively.</p>
+                        
+                        <h3>Culture Change Management</h3>
+                        
+                        <p>Culture transformation is fundamentally a change management challenge that requires structured approaches to address resistance, build momentum, and sustain progress over time.</p>
+                        
+                        <h3>Change Readiness & Resistance Management</h3>
+                        
+                        <p>We assess organizational readiness for culture change and develop strategies to address sources of resistance while building coalition of support for transformation initiatives.</p>
+                        
+                        <h3>Employee Engagement & Participation</h3>
+                        
+                        <p>Successful culture change requires active employee participation, not passive compliance. We design engagement strategies that invite employees to be co-creators of the new culture while providing meaningful opportunities for input and involvement.</p>
+                        
+                        <h3>Progress Monitoring & Measurement</h3>
+                        
+                        <p>Culture change is a long-term journey that requires ongoing measurement and course correction. We implement measurement frameworks that track culture change progress and provide insights for continuous improvement.</p>
+                        
+                        <h3>Sustainability & Reinforcement</h3>
+                        
+                        <p>The ultimate test of culture transformation is sustainability—ensuring that positive changes persist and continue to evolve over time. We help organizations build reinforcement mechanisms that embed new cultural elements permanently.</p>
+                        
+                        <h3>Expected Outcomes & Business Impact</h3>
+                        
+                        <p>Organizations that successfully transform their cultures with our guidance typically see significant improvements across multiple business metrics:</p>
+                        
+                        <ul>
+                            <li>35-50% improvement in employee engagement scores</li>
+                            <li>25-40% reduction in voluntary turnover rates</li>
+                            <li>30-45% improvement in internal collaboration ratings</li>
+                            <li>20-35% increase in innovation metrics and new idea generation</li>
+                            <li>15-25% improvement in customer satisfaction scores</li>
+                            <li>Significant enhancement in organizational reputation and employer brand strength</li>
+                        </ul>
+                        
+                        <p>Ready to build a culture that drives exceptional business results and creates a workplace where employees thrive? Our team of culture transformation experts is here to guide you through every step of your journey. Let's discuss how we can help you create a cultural competitive advantage that sets your organization apart.</p>
+                    </div>
+                    
+                    <!-- Quote Form (30% width) -->
+                    <div class="quote-form" id="quote">
+                        <h3>Get a Quote</h3>
+                        <form id="quoteForm">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="companyName">Company Name *</label>
+                                <input type="text" id="companyName" name="companyName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="workEmail">Work Email *</label>
+                                <input type="email" id="workEmail" name="workEmail" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phoneNumber">Phone Number</label>
+                                <input type="tel" id="phoneNumber" name="phoneNumber">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Tell us about your culture development needs</label>
+                                <textarea id="message" name="message" placeholder="Please describe your current culture challenges and transformation objectives..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="form-submit">Submit Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTAwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSIwIiB5PSIzMCIgZm9udC1mYW1pbHk9IlBvcHBpbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiPgo8dHNwYW4gZmlsbD0iI2ZmZmZmZiI+aHI8L3RzcGFuPgo8dHNwYW4gZmlsbD0iIzQzODVmNSI+YjwvdHNwYW4+Cjx0c3BhbiBmaWxsPSIjZmZmZmZmIj5zPC90c3Bhbj4KPC90ZXh0Pgo8L3N2Zz4=" alt="HR B School">
+                    </div>
+                    <p class="footer-mission">Empowering HR professionals with world-class education and consultancy services to drive organizational excellence.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#home">Home</a></li>
+                        <li><a href="../index.html#courses">Courses</a></li>
+                        <li><a href="../index.html#consultancy">Consultancy</a></li>
+                        <li><a href="../index.html#about">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Contact Information</h4>
+                    <div class="contact-info">
+                        <p>📍 123 Business District, Professional Plaza, Suite 456</p>
+                        <p>📧 info@hrbschool.com</p>
+                        <p>📞 +1 (555) 123-4567</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">🔗</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">📺</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 HR B School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script>
+        // Form handling for the quote form
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Basic form validation
+            if (!data.fullName || !data.companyName || !data.workEmail) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(data.workEmail)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+            
+            // Show success message (in a real implementation, this would submit to a server)
+            alert('Thank you for your inquiry! We will contact you within 24 hours to discuss your culture development and change needs.');
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>

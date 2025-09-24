@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Technology Implementation - HR B School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .service-page {
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+        
+        .service-hero {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-green));
+            color: var(--white);
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .service-hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .service-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .service-content {
+            padding: 4rem 0;
+        }
+        
+        .content-wrapper {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+        
+        .service-details h2 {
+            color: var(--text-dark);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .service-details h3 {
+            color: var(--primary-blue);
+            font-size: 1.3rem;
+            margin: 2rem 0 1rem 0;
+            font-weight: 600;
+        }
+        
+        .service-details p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .service-details ul {
+            margin: 1.5rem 0;
+            padding-left: 1.5rem;
+        }
+        
+        .service-details li {
+            color: var(--text-light);
+            margin-bottom: 0.8rem;
+            line-height: 1.6;
+        }
+        
+        .quote-form {
+            background: #f8f9fa;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 120px;
+        }
+        
+        .quote-form h3 {
+            color: var(--text-dark);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            color: var(--text-dark);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e1e5e9;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            height: 120px;
+        }
+        
+        .form-submit {
+            width: 100%;
+            background: var(--primary-blue);
+            color: var(--white);
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .form-submit:hover {
+            background: #2968d8;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(67, 133, 245, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .service-hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .content-wrapper {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .quote-form {
+                position: static;
+                margin-top: 2rem;
+            }
+            
+            .service-content {
+                padding: 2rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="../index.html">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTAwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSIwIiB5PSIzMCIgZm9udC1mYW1pbHk9IlBvcHBpbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiPgo8dHNwYW4gZmlsbD0iIzE4YTE2ZSI+aHI8L3RzcGFuPgo8dHNwYW4gZmlsbD0iIzQzODVmNSI+YjwvdHNwYW4+Cjx0c3BhbiBmaWxsPSIjMTA3MDRlIj5zPC90c3Bhbj4KPC90ZXh0Pgo8L3N2Zz4=" alt="HR B School">
+                    </a>
+                </div>
+                
+                <!-- Navigation -->
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                        <li><a href="../index.html#courses" class="nav-link">Courses</a></li>
+                        <li><a href="../index.html#consultancy" class="nav-link active">Consultancy</a></li>
+                        <li><a href="../index.html#about" class="nav-link">About Us</a></li>
+                        <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- CTA Button -->
+                <a href="#quote" class="btn btn-primary header-cta">Get a Quote</a>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="service-page">
+        <!-- Service Hero Section -->
+        <section class="service-hero">
+            <div class="container">
+                <h1>HR Technology Implementation</h1>
+                <p>Transform your HR operations with cutting-edge technology solutions and digital transformation strategies.</p>
+            </div>
+        </section>
+
+        <!-- Service Content -->
+        <section class="service-content">
+            <div class="container">
+                <div class="content-wrapper">
+                    <!-- Service Details (70% width) -->
+                    <div class="service-details">
+                        <h2>Modernize Your HR with Advanced Technology</h2>
+                        
+                        <p>In today's digital-first business environment, HR technology is no longer optional—it's essential for organizational success. The right HR technology stack can transform your human resources function from an administrative cost center into a strategic business driver that enhances employee experience, improves decision-making, and drives organizational performance.</p>
+                        
+                        <p>Our HR Technology Implementation consultancy helps organizations select, implement, and optimize the technology solutions that best fit their unique needs, culture, and strategic objectives. We bring deep expertise across the entire HR technology ecosystem, from core HRIS platforms to specialized point solutions.</p>
+                        
+                        <h3>Comprehensive Technology Assessment & Strategy</h3>
+                        
+                        <p>Every successful HR technology implementation starts with a thorough understanding of your current state and future vision. We conduct comprehensive assessments that evaluate your existing technology landscape, identify gaps and opportunities, and develop a strategic roadmap for digital transformation.</p>
+                        
+                        <ul>
+                            <li><strong>Current State Analysis:</strong> Detailed evaluation of existing HR systems, processes, and technology capabilities.</li>
+                            <li><strong>Future State Vision:</strong> Define the target technology architecture aligned with business strategy and HR objectives.</li>
+                            <li><strong>Gap Analysis & Prioritization:</strong> Identify technology gaps and prioritize implementation based on business impact and ROI.</li>
+                            <li><strong>Vendor Selection & RFP Management:</strong> Guide the vendor selection process to ensure optimal technology fit.</li>
+                            <li><strong>Implementation Roadmap:</strong> Develop phased implementation plans that minimize disruption and maximize success.</li>
+                            <li><strong>Change Management Strategy:</strong> Ensure user adoption and organizational readiness for technology transformation.</li>
+                        </ul>
+                        
+                        <h3>Core HR Technology Solutions</h3>
+                        
+                        <p>We have extensive experience implementing and optimizing a wide range of HR technology solutions:</p>
+                        
+                        <h3>Human Resource Information Systems (HRIS)</h3>
+                        
+                        <p>Modern HRIS platforms serve as the foundation of your HR technology stack. We help you select and implement systems that provide comprehensive employee data management, self-service capabilities, and robust reporting and analytics functionality.</p>
+                        
+                        <h3>Talent Management Platforms</h3>
+                        
+                        <p>Integrated talent management solutions that span the entire employee lifecycle—from recruitment and onboarding through performance management, learning and development, and succession planning. We ensure seamless integration and optimal user experience across all modules.</p>
+                        
+                        <h3>Employee Experience Platforms</h3>
+                        
+                        <p>Modern employees expect consumer-grade technology experiences at work. We implement employee experience platforms that provide intuitive, mobile-first interfaces that drive engagement and productivity while reducing administrative burden on HR teams.</p>
+                        
+                        <h3>People Analytics & Business Intelligence</h3>
+                        
+                        <p>Transform HR data into actionable insights with advanced analytics and business intelligence solutions. We implement systems that provide real-time visibility into key HR metrics, predictive analytics capabilities, and sophisticated reporting dashboards.</p>
+                        
+                        <h3>Implementation Excellence</h3>
+                        
+                        <p>Technology implementation success depends on more than just technical configuration. Our proven implementation methodology addresses all critical success factors:</p>
+                        
+                        <ul>
+                            <li><strong>Project Management:</strong> Rigorous project management disciplines to ensure on-time, on-budget delivery.</li>
+                            <li><strong>Data Migration & Integration:</strong> Seamless data migration and system integration to preserve data integrity.</li>
+                            <li><strong>Process Optimization:</strong> Redesign HR processes to leverage new technology capabilities fully.</li>
+                            <li><strong>User Training & Support:</strong> Comprehensive training programs and ongoing support to drive user adoption.</li>
+                            <li><strong>Testing & Quality Assurance:</strong> Thorough testing protocols to ensure system reliability and performance.</li>
+                            <li><strong>Go-Live Support:</strong> Hands-on support during go-live to ensure smooth transition and immediate issue resolution.</li>
+                        </ul>
+                        
+                        <h3>Digital Transformation Beyond Technology</h3>
+                        
+                        <p>True digital transformation requires more than just new technology—it requires new ways of thinking, working, and delivering value. We help organizations reimagine their HR operating model to fully leverage technology investments.</p>
+                        
+                        <h3>Expected Return on Investment</h3>
+                        
+                        <p>Organizations that partner with us for HR technology implementation typically achieve significant measurable returns:</p>
+                        
+                        <ul>
+                            <li>40-60% reduction in administrative processing time</li>
+                            <li>25-35% improvement in HR service delivery speed</li>
+                            <li>50-70% increase in employee self-service adoption</li>
+                            <li>30-45% improvement in data accuracy and reporting capabilities</li>
+                            <li>20-30% reduction in HR operational costs</li>
+                            <li>Significant improvement in employee satisfaction with HR services</li>
+                        </ul>
+                        
+                        <p>Ready to transform your HR function with cutting-edge technology? Our team of HR technology experts is here to guide you through every step of your digital transformation journey. Let's discuss how we can help you build a technology-enabled HR function that drives business success.</p>
+                    </div>
+                    
+                    <!-- Quote Form (30% width) -->
+                    <div class="quote-form" id="quote">
+                        <h3>Get a Quote</h3>
+                        <form id="quoteForm">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="companyName">Company Name *</label>
+                                <input type="text" id="companyName" name="companyName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="workEmail">Work Email *</label>
+                                <input type="email" id="workEmail" name="workEmail" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phoneNumber">Phone Number</label>
+                                <input type="tel" id="phoneNumber" name="phoneNumber">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Tell us about your HR technology needs</label>
+                                <textarea id="message" name="message" placeholder="Please describe your current HR technology challenges and implementation objectives..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="form-submit">Submit Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTAwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSIwIiB5PSIzMCIgZm9udC1mYW1pbHk9IlBvcHBpbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiPgo8dHNwYW4gZmlsbD0iI2ZmZmZmZiI+aHI8L3RzcGFuPgo8dHNwYW4gZmlsbD0iIzQzODVmNSI+YjwvdHNwYW4+Cjx0c3BhbiBmaWxsPSIjZmZmZmZmIj5zPC90c3Bhbj4KPC90ZXh0Pgo8L3N2Zz4=" alt="HR B School">
+                    </div>
+                    <p class="footer-mission">Empowering HR professionals with world-class education and consultancy services to drive organizational excellence.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#home">Home</a></li>
+                        <li><a href="../index.html#courses">Courses</a></li>
+                        <li><a href="../index.html#consultancy">Consultancy</a></li>
+                        <li><a href="../index.html#about">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Contact Information</h4>
+                    <div class="contact-info">
+                        <p>📍 123 Business District, Professional Plaza, Suite 456</p>
+                        <p>📧 info@hrbschool.com</p>
+                        <p>📞 +1 (555) 123-4567</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">🔗</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">📺</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 HR B School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script>
+        // Form handling for the quote form
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Basic form validation
+            if (!data.fullName || !data.companyName || !data.workEmail) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(data.workEmail)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+            
+            // Show success message (in a real implementation, this would submit to a server)
+            alert('Thank you for your inquiry! We will contact you within 24 hours to discuss your HR technology implementation needs.');
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>
